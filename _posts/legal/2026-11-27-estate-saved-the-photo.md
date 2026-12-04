@@ -18,7 +18,7 @@ You do not need to launch a family-history project to close that gap. Pick one p
 
 ## The Detail You Remember Is Not Written in the Picture
 
-IYou can see a birthday cake in the photo. You cannot see that your father baked it after working a night shift, or that the neighbor in the background became the person your family depended on. **The picture records the scene. You supply the context.**
+You can see a birthday cake in the photo. You cannot see that your father baked it after working a night shift, or that the neighbor in the background became the person your family depended on. **The picture records the scene. You supply the context.**
 
 That context does not need to be dramatic. The house in the background may have belonged to a neighbor, not your grandparents. A person missing from the frame may have been the one taking the photo. Details that seem obvious to you can be impossible to recover from the image alone.
 
