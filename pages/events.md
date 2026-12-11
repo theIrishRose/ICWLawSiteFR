@@ -12,15 +12,12 @@ Get trusted legal guidance at one of my free educational events. Learn how to pr
 
 I believe everyone deserves access to reliable information before making important legal decisions. That's why I host free events covering the questions families ask me most about estate planning.
 
-Whether you're planning ahead, caring for aging parents, or navigating a recent life change, these events provide practical information and answers to help you make informed decisions.
+Whether you're planning ahead, caring for aging parents, or dealing with a recent life change, these events provide practical information and answers to help you make informed decisions.
 
-**Reserve your spot below. Registration is free.**
+## Upcoming events
 
-## Events coming soon
+{% include _events-list.html %}
 
-My next event date will be posted here soon. In the meantime, start with my free Guardian & Kids Protection Checklist, the same 10 steps I cover with young families.
+Want something you can use today? Start with my free Guardian & Kids Protection Checklist, the same 10 steps I cover with young families.
 
 {% include _guardian-checklist-cta.html heading="Get the free checklist" text="10 practical steps to make sure your children are cared for by the people you choose." %}
-
-**Can't attend live?**
-Register anyway, and I'll let you know if a replay is available.

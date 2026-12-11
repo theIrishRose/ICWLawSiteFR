@@ -1,0 +1,56 @@
+{% comment %}
+Lists upcoming events from _data/events.yml.
+Dates before today are left out when the site builds. The script at the
+bottom also hides dates that pass between builds (at 9 PM Eastern on the
+event day), and shows the "coming soon" message once nothing is left.
+{% endcomment %}
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% assign shown = 0 %}
+<div id="event-list">
+<p><strong>Reserve your spot below. Registration is free, and you'll pick your date on the form.</strong></p>
+{% for event in site.data.events %}
+{% assign upcoming = "" | split: "" %}
+{% for d in event.dates %}{% assign day = d | date: "%Y-%m-%d" %}{% if day >= today %}{% assign upcoming = upcoming | push: day %}{% endif %}{% endfor %}
+{% if upcoming.size > 0 %}
+{% assign shown = shown | plus: 1 %}
+{% assign upcoming = upcoming | sort %}
+<div class="event-card panel radius">
+<h3>{{ event.title }}</h3>
+<p>{{ event.description }}</p>
+<p><strong>{{ event.location }}</strong></p>
+<ul class="event-dates">
+{% for day in upcoming %}<li data-event-end="{{ day }}T21:00:00-05:00">{{ day | date: "%A, %B %-d, %Y" }}, {{ event.time }}</li>
+{% endfor %}</ul>
+<p><a class="button radius" href="{{ event.register_url }}" target="_blank" rel="noopener">Register free</a></p>
+</div>
+{% endif %}
+{% endfor %}
+<p><strong>Can't attend live?</strong> Register anyway, and I'll let you know if a replay is available.</p>
+</div>
+<div id="event-none"{% if shown > 0 %} style="display:none"{% endif %}>
+<p>My next event date will be posted here soon.</p>
+</div>
+{% if shown == 0 %}<style>#event-list { display: none; }</style>{% endif %}
+<script>
+(function () {
+  var now = new Date();
+  var cards = document.querySelectorAll('#event-list .event-card');
+  var visible = 0;
+  for (var i = 0; i < cards.length; i++) {
+    var items = cards[i].querySelectorAll('[data-event-end]');
+    var left = 0;
+    for (var j = 0; j < items.length; j++) {
+      if (new Date(items[j].getAttribute('data-event-end')) < now) {
+        items[j].style.display = 'none';
+      } else {
+        left++;
+      }
+    }
+    if (left === 0) { cards[i].style.display = 'none'; } else { visible++; }
+  }
+  if (visible === 0) {
+    document.getElementById('event-list').style.display = 'none';
+    document.getElementById('event-none').style.display = '';
+  }
+})();
+</script>

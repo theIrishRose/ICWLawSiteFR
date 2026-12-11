@@ -1,0 +1,17 @@
+# Events shown on the Events page (/events/).
+#
+# To add a date: add a line under "dates" in "YYYY-MM-DD" form, inside quotes.
+# Past dates hide themselves on the page, so you can delete them whenever
+# it's convenient.
+#
+# To add a different event: copy the whole block below (from "- title" down)
+# and change the details.
+
+- title: "Life & Legacy Planning®: Keep Your Family Out of Court and Conflict"
+  location: "Live on Zoom"
+  time: "7:00 PM Eastern"
+  register_url: "https://app.lawmatics.com/forms/share/7d4f7556-a2b1-477f-b31e-abd88c9b4898"
+  description: "What really happens to your family if something happens to you? I'll walk through one family's story to show the mistakes a will alone doesn't fix, and how a complete plan keeps your kids, pets and assets out of probate court and out of family arguments. No legal background needed. Bring your questions."
+  dates:
+    - "2027-01-13"
+    - "2027-01-27"
